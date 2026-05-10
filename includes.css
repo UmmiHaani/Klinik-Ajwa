@@ -1,0 +1,5 @@
+/* Basic styles for Klinik Ajwa lists (optional). */
+body { font-family: sans-serif; margin: 1rem; }
+.error { color: #c00; }
+table { border-collapse: collapse; }
+td, th { padding: 0.25rem 0.5rem; }
